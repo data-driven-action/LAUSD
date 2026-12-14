@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Day of Action social toolkit</title>
-<meta name="claude:search" content="A one-page social media toolkit for an LAUSD day of action: a five-day posting plan, accounts to tag, copy-ready captions in English and Spanish, Story ideas, photo tips and a list of local outlets to ask for reshares. Bold poster style in teal, persimmon and cream with copy buttons. Also called a social media kit or posting guide.">
+<meta name="claude:search" content="A one-page social media toolkit for an LAUSD day of action: a three-day posting plan, accounts to tag, a list of school board and city officials, copy-ready captions in English and Spanish, Story ideas, photo tips and a list of local outlets to ask for reshares. Bold poster style in teal, persimmon and cream with copy buttons. Also called a social media kit or posting guide.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Anton&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#F4F1EA,#0d2730);--ink:light-dark(#111,#F4F1EA);--teal:#12485A;--acc:#D9542A;--river:#8EC3D3;--card:light-dark(#fff,#12485A);--line:light-dark(#111,#F4F1EA)}
@@ -37,7 +37,15 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset
 .tags{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
 .tag{background:#fff;color:#111;border:3px solid #111;padding:6px 12px;font-weight:800}
 .tag small{display:block;font-weight:400;font-size:13px}
-ol.tips,ul.tips{padding-left:22px;max-width:760px}ol.tips li,ul.tips li{margin:10px 0}
+.tag small.area{margin-top:4px;max-width:260px}
+details{background:#fff;color:#111;border:3px solid #111;margin:14px 0;padding:0 18px}
+summary{font-weight:800;font-size:19px;min-height:52px;display:flex;align-items:center;cursor:pointer}
+details[open]{padding-bottom:18px}
+summary{list-style:none;gap:12px}summary::-webkit-details-marker{display:none}summary::after{content:"+";margin-left:auto;font-size:28px}details[open] summary::after{content:"\2013"}
+details .tag{border-width:2px}
+.mini{display:block;margin-top:6px;min-height:40px;padding:0 12px;font-size:13px}
+.tags.sm{gap:6px}.tags.sm .tag{border-width:2px;padding:3px 8px;font-size:14px;font-weight:700}.tags.sm .tag small{font-size:12px}
+ol.tips,ul.tips{padding-left:22px;max-width:760px}ol.tips li,ul.tips li{margin:0 0 10px;break-inside:avoid}
 .list{columns:2 300px;column-gap:30px}.list p{break-inside:avoid;margin:0 0 10px}
 .note{font-size:14px;opacity:.85}
 footer{background:var(--teal);color:#F4F1EA;padding:30px 0;font-size:15px}
@@ -47,85 +55,92 @@ a{color:inherit}
 <header><div class="wrap">
 <div class="k">Day of Action · Tuesday 12/15</div>
 <h1>Social media<br><span class="hl">toolkit</span></h1>
-<p>What to post, when, who to tag, and how to reach people beyond our parent chats.</p>
+<p>Who to tag, what to post, and when. Copy, paste, and make it your own.</p>
 </div></header>
-<nav class="scroll"><a href="#plan">Posting plan</a><a href="#tags">Who to tag</a><a href="#captions">Captions</a><a href="#stories">Story ideas</a><a href="#photos">Photo tips</a><a href="#reach">Get it seen</a><a href="#facts">Keep it accurate</a></nav>
-
-<section id="plan"><div class="wrap">
-<h2>Posting plan, Sun to Wed</h2>
-<p class="lede">You don't need to do all of it. One post on Tuesday and one share before helps a lot.</p>
-<div class="plan" id="days"></div>
-</div></section>
-
 <section id="tags" class="alt"><div class="wrap">
 <h2>Who to tag</h2>
-<p class="lede">Each handle was checked on the account's own official website.</p>
 <div class="tags" id="taglist"></div>
-<p><b>Also tag your own LAUSD Board member</b> (all 7 are listed at <a href="https://boe.lausd.org">boe.lausd.org</a>) and <b>your state reps</b> (look them up by address at <a href="https://findyourrep.legislature.ca.gov">findyourrep.legislature.ca.gov</a>).</p>
+<div class="grid2">
 <div class="box"><h3>Copy all tags + hashtags</h3><div class="copy" id="tagcopy"></div><button data-c="tagcopy">Copy</button></div>
-</div></section>
-
-<section id="captions"><div class="wrap">
-<h2>Ready-to-copy captions</h2>
-<p class="lede">Swap in your school's name and add one real detail of your own.</p>
-<div class="grid2" id="caps"></div>
+<div class="box"><h3>Copy all LAUSD Board handles</h3><div class="copy" id="boardcopy"></div><button data-c="boardcopy">Copy</button></div>
+</div>
+<details><summary>LAUSD Board: who represents your area</summary>
+<p><b>Find yours by address:</b> on the LA County <a href="https://www.lavote.gov/precinctmap">district lookup</a>, type your house number and street name (no "Ave" or "St"), pick your address, and find the LAUSD Board District number. Highland Park and some other areas are split between two districts.</p>
+<div class="tags" id="boardlist"></div>
+<p class="note">From LAUSD's <a href="https://boe.lausd.org/meet-the-board">Meet the Board</a> page, December 2026.</p>
+</details>
+<p style="margin:14px 0 4px"><b>LA City:</b></p>
+<div class="tags" id="citylist"></div>
 </div></section>
 
 <section id="stories" class="or"><div class="wrap">
 <h2>Story ideas</h2>
 <ol class="tips">
+<li><b>Countdown sticker</b> to Tuesday morning. Followers can tap it to get a reminder.</li>
 <li><b>Poll sticker:</b> "Coming to the picket Tuesday?" Yes / Cheering from afar</li>
-<li><b>Link sticker</b> to the letter page or comment form: "Takes 5 minutes."</li>
-<li><b>Question box:</b> "Which adult at your kid's school would you fight for?" Positions only, no staff names.</li>
-<li><b>Tuesday:</b> repost every picket photo you're tagged in and save the best to a Highlight.</li>
+<li><b>Question box:</b> "Which adult at your kid's school would you fight for?" Then share the answers. Positions only, no staff names.</li>
+<li><b>Tuesday:</b> repost every family's picket photo you're tagged in. Save the best to a Highlight.</li>
 </ol>
 </div></section>
 
 <section id="photos"><div class="wrap">
 <h2>Photo + video tips</h2>
-<div class="grid2">
-<ul class="tips">
-<li><b>One wide shot</b> of the crowd with the school name in it, plus readable signs.</li>
-<li><b>Vertical video,</b> 10 to 15 seconds. A chant works great.</li>
-<li><b>Post within the hour</b> and drop it in your parent chat.</li>
+<ul class="tips" style="columns:2 320px;column-gap:30px;max-width:none">
+<li><b>One wide shot</b> showing the crowd with the school name or sign in it.</li>
+<li><b>Signs facing the camera</b>, close enough to read.</li>
+<li><b>Shoot vertical</b> video, 10 to 15 seconds. A chant or cheer works great.</li>
+<li><b>Post within the hour.</b> News outlets and reshare accounts move fast on the day.</li>
+<li><b>Faces OK: ask when taking the photo.</b> Your own kids are your call. For other kids, ask their grown-up. For teachers and staff, ask them. Didn't get to ask? Crop or blur the face, or pick another shot, before posting.</li>
+<li><b>Say where and when</b> in the caption so people know it's real and local.</li>
+<li><b>Drop your post</b> back in your parent chat so everyone can share it.</li>
 </ul>
-<ul class="tips">
-<li><b>Kids' faces:</b> only with their parents' OK. Backs of heads and signs are safe.</li>
-<li><b>Staff:</b> ask before featuring a teacher or aide up close.</li>
-<li><b>Say where and when</b> in the caption so it reads as real and local.</li>
-</ul>
-</div>
 </div></section>
 
-<section id="reach" class="alt"><div class="wrap">
-<h2>Get it seen beyond our circle</h2>
-<p class="lede">Tags get buried. DM news outlets one photo; ask community accounts to reshare to their story.</p>
+<section id="plan"><div class="wrap">
+<h2>Posting plan, Mon to Wed</h2>
+<p class="lede">One share Monday and one post Tuesday helps a lot.</p>
+<div class="plan" id="days"></div>
+</div></section>
+
+<section id="more"><div class="wrap">
+<h2>More help</h2>
+<details><summary>Ready-to-copy captions (EN + ES)</summary>
+<p>Swap in your school's name and add one real detail of your own.</p>
+<div class="grid2" id="caps"></div>
+</details>
+<details><summary>Get it seen beyond our circle</summary>
+<p>Tags get buried. A short DM with one photo works better for news outlets. For community accounts, ask "Would you reshare this to your story Tuesday?"</p>
 <div class="list" id="outlets"></div>
-<p class="note">Each account is linked from the outlet's or group's own website.</p>
+<p class="note">The first 10 accounts are linked from each outlet's or group's own website. The Highland Park pages are from an Eastsider article, and the last 4 Eagle Rock pages are from search only, so check they're still active before tagging.</p>
 <div class="box" style="margin-top:20px"><h3>DM template for news outlets</h3><div class="copy" id="dm">Hi! LAUSD families and staff are picketing at schools across LA on Tuesday 12/15, before the morning bell, and heading to the LAUSD Board meeting at 333 S. Beaudry Ave (public comment 3:30 PM). Next year, high-need school funding drops from $603M to $80M, and 481 LAUSD schools lose all of it. Happy to share photos or connect you with parents.</div><button data-c="dm">Copy</button></div>
-</div></section>
-
-<section id="facts"><div class="wrap">
-<h2>Keep it accurate</h2>
+</details>
+<details><summary>Keep it accurate</summary>
 <ul class="tips">
-<li><b>"$603M → $80M":</b> high-need school funding (SENI) next year, an 87% cut; 481 schools lose all of it. (UTLA funding tool)</li>
-<li><b>"$3.9 billion":</b> say the state is "holding back" school funding, not that it "owes" it. (EdSource)</li>
-<li><b>Contracts:</b> the Board voted 7-0 in March to publish ALL outside contracts; the Nov 30 database covers only part. Say "show us ALL the contracts."</li>
-<li><b>It's a picket, not a strike.</b> School is open. Name positions, not staff.</li>
+<li><b>"$603M → $80M":</b> high-need school funding (SENI) next year, an 87% cut. 481 LAUSD schools lose all of it. (UTLA SENI/TSP funding tool)</li>
+<li><b>"The state is holding back $3.9 billion"</b> in school funding that districts say is due now. Say "holding back" or "release," not "owes." (EdSource)</li>
+<li><b>Contracts:</b> the Board voted 7-0 in March 2026 to make ALL outside contracts public by November. The database posted Nov 30 only covers part of them. Say "show us ALL the contracts," not "there's no database."</li>
+<li><b>Pickets:</b> it's a picket, not a strike. School is open as usual.</li>
+<li><b>People:</b> talk about positions (aides, counselors, tutors, campus aides), not named staff.</li>
 </ul>
+</details>
 </div></section>
 
 <footer><div class="wrap">Shared by the LAUSD Parent Community. Times and meeting details from boe.lausd.org; check your school's parent group or UTLA rep for your school's picket plan.</div></footer>
 
 <script>{
 const days=[
-["Sun 12/13","Remind + prep",["Story: send your written comment tonight (link sticker)","Sign-making photos, kids' hands, no faces"],0],
-["Mon 12/14","Sign-up day",["10 AM Story: Board speaker sign-up is open, spots fill fast","Evening: countdown sticker + \"see you tomorrow\""],0],
+["Mon 12/14","Get ready",["Evening: countdown sticker + \"see you tomorrow\""],0],
 ["Tue 12/15","Day of action",["Morning: picket photo or 10-sec video, tag everyone","3:00 PM: Beaudry photo if you're there (public comment 3:30)","All day: reshare families' posts"],1],
 ["Wed 12/16","Say thanks",["Recap carousel of the best photos","Thank teachers, staff and families who showed up"],0]];
 document.getElementById('days').innerHTML=days.map(([d,t,l,k])=>`<div class="day${k?' key':''}"><div class="d">${d}</div><div class="t">${t}</div><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
 const tags=[["@utlanow","UTLA (teachers' union)"],["@seiulocal99","SEIU 99 (support staff)"],["@laschools","LAUSD"],["@becerraforgovernor","Governor-elect Becerra"]];
 document.getElementById('taglist').innerHTML=tags.map(([h,w])=>`<span class="tag">${h}<small>${w}</small></span>`).join('');
+const board=[["District 1","Sherlett Hendy Newbill","","@sherlett4bd1","South LA west of the 110, Miracle Mile, University Park (USC), West Athens"],["District 2","Rocío Rivas","Vice President","@drrivasforlastudents","Downtown, Boyle Heights, Lincoln Heights, El Sereno, East LA, Echo Park, Los Feliz, part of Highland Park"],["District 3","Scott Schmerelson","President","@scottschmerelson","West Valley: Woodland Hills, West Hills, Sherman Oaks, Granada Hills, Porter Ranch"],["District 4","Nick Melvoin","","@nickmelvoin","Westside: Venice, Pacific Palisades, West Hollywood, part of Reseda"],["District 5","Karla Griego","","@karla4lastudents","Eagle Rock, Atwater Village, Glassell Park, part of Highland Park, Hollywood, Koreatown, Huntington Park, Bell, Maywood"],["District 6","Kelly Gonez","","@kelly_gonez","East Valley: Panorama City, Sun Valley, Pacoima, Sylmar, Sunland-Tujunga"],["District 7","Tanya Ortiz Franklin","","@lausdbd7","South Bay: Gardena, San Pedro, Wilmington, Florence-Firestone"],["Student Board Member","Anely Cortez Lopez","","",""]];
+document.getElementById('boardlist').innerHTML=board.map(([d,n,r,h,a])=>`<span class="tag">${n}<small>${d}${r?' · '+r:''}${h?' · '+h:''}</small>${a?`<small class="area">${a}</small>`:''}${h?`<button class="mini" data-h="${h}">Copy ${h}</button>`:''}</span>`).join('');
+document.getElementById('boardcopy').textContent=board.map(b=>b[3]).filter(Boolean).join(' ');
+document.addEventListener('click',async e=>{const b=e.target.closest('button[data-h]');if(!b)return;const t=b.textContent;try{await navigator.clipboard.writeText(b.dataset.h);b.textContent='Copied!'}catch(_){b.textContent=b.dataset.h}setTimeout(()=>b.textContent=t,1500)});
+const city=[["Mayor of Los Angeles","Nithya Raman","@nithyaforthecity"]];
+document.getElementById('citylist').innerHTML=city.map(([d,n,h])=>`<span class="tag">${n}<small>${d}${h?' · '+h:''}</small>${h?`<button class="mini" data-h="${h}">Copy ${h}</button>`:''}</span>`).join('');
 const T="@utlanow @seiulocal99 @laschools @becerraforgovernor";
 const H="#StopTheCuts #FundOurSchools #UTLA #LAUSD";
 document.getElementById('tagcopy').textContent=T+"\n"+H;
@@ -134,11 +149,11 @@ const caps=[
 ["Board meeting (afternoon)",`Families at the LAUSD Board meeting today. Before you cut the adults who keep our kids safe and learning, fund our schools. And show us ALL the contracts.\n\n${T}\n${H}`],
 ["Piquete (mañana), español",`Esta mañana en (tu escuela) con familias, maestros y personal. El presupuesto de LAUSD para el próximo año recorta asistentes, consejeros, tutores y supervisores que nuestros niños necesitan, mientras California retiene $3.9 mil millones en fondos escolares. Financien nuestras escuelas.\n\n${T}\n${H}`],
 ["Junta del Consejo (tarde), español",`Familias presentes hoy en la junta del Consejo de LAUSD. Antes de recortar a los adultos que cuidan y enseñan a nuestros niños, financien nuestras escuelas.\n\n${T}\n${H}`],
-["Before Tuesday (Sun to Mon)",`Tuesday 12/15, families are joining teachers and staff on the picket line at every LAUSD school before the bell. School is open as usual. Walk your kid in, then come back out. Who's coming with me?\n\n${H}`],
+["Before Tuesday (Monday)",`Tuesday 12/15, families are joining teachers and staff on the picket line at every LAUSD school before the bell. School is open as usual. Walk your kid in, then come back out. Who's coming with me?\n\n${H}`],
 ["Wednesday recap",`Thank you to every family, teacher and staff member who showed up yesterday. This is what a school community looks like. We're not done: keep the emails coming to the Board and Governor-elect Becerra.\n\n${T}\n${H}`]];
 document.getElementById('caps').innerHTML=caps.map(([t,c],i)=>`<div class="box"><h3>${t}</h3><div class="copy" id="c${i}"></div><button data-c="c${i}">Copy</button></div>`).join('');
 caps.forEach(([t,c],i)=>document.getElementById('c'+i).textContent=c);
-const outlets=[["@theeastsider","The Eastsider"],["@lataco","L.A. Taco"],["@laistofficial","LAist"],["@edsource","EdSource"],["@knockdotla","Knock LA"],["@lapublicpress","LA Public Press"],["@hey.lalocal","The LA Local"],["@theoccidentalnews","The Occidental"],["@ernc_la","Eagle Rock Neighborhood Council"],["@highlandparknc","Highland Park NC"]];
+const outlets=[["@theeastsider","The Eastsider"],["@lataco","L.A. Taco"],["@laistofficial","LAist"],["@edsource","EdSource"],["@knockdotla","Knock LA"],["@lapublicpress","LA Public Press"],["@hey.lalocal","The LA Local"],["@theoccidentalnews","The Occidental"],["@ernc_la","Eagle Rock Neighborhood Council"],["@highlandparknc","Highland Park NC"],["@highlandpark90042","Highland Park news page"],["@highland_park_nela","Highland Park community page"],["@thenewyorkblvd","Highland Park news page"],["@eaglerocklocal","Eagle Rock Local"],["@happeningineaglerockca","Happening in Eagle Rock"],["@eagle_rock_la","Eagle Rock page"],["@eaglerockcommunityassociation","Eagle Rock Community Association"]];
 document.getElementById('outlets').innerHTML=outlets.map(([h,n])=>`<p><b>${h}</b> · ${n}</p>`).join('');
 document.addEventListener('click',async e=>{const b=e.target.closest('button[data-c]');if(!b)return;const txt=document.getElementById(b.dataset.c).textContent;try{await navigator.clipboard.writeText(txt);b.textContent='Copied!'}catch(_){const r=document.createRange();r.selectNodeContents(document.getElementById(b.dataset.c));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected, now copy'}setTimeout(()=>b.textContent='Copy',2000)});
 }</script>
