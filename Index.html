@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Day of Action social toolkit (Copy)</title>
+<meta name="claude:search" content="A one-page social media toolkit for an LAUSD day of action: a five-day posting plan, accounts to tag, copy-ready captions in English and Spanish, Story ideas, photo tips and a list of local outlets to ask for reshares. Bold poster style in teal, persimmon and cream with copy buttons. Also called a social media kit or posting guide.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Anton&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F4F1EA,#0d2730);--ink:light-dark(#111,#F4F1EA);--teal:#12485A;--acc:#D9542A;--river:#8EC3D3;--card:light-dark(#fff,#12485A);--line:light-dark(#111,#F4F1EA)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Bricolage Grotesque",system-ui,sans-serif;overflow-x:clip}
+.scroll{overflow-x:auto}html{scroll-padding-top:72px}
+h1,h2,.big{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.05;text-transform:uppercase;margin:0}
+h1{font-size:clamp(44px,8vw,84px)}h2{font-size:clamp(34px,5vw,52px);margin-bottom:8px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+header{background:var(--teal);color:#F4F1EA;padding:44px 0 56px}
+header .k{font-weight:800;color:var(--river);font-size:18px}
+header p{max-width:640px;font-size:19px}
+.hl{background:var(--acc);color:#fff;padding:0 10px;display:inline-block}
+nav{display:flex;gap:10px;flex-wrap:nowrap;padding:14px 20px;background:var(--bg);border-bottom:3px solid var(--line)}
+nav a{flex:none;color:var(--ink);font-weight:700;text-decoration:none;border:2px solid var(--line);padding:6px 12px;border-radius:99px;font-size:15px}
+@media(min-width:900px){nav{position:sticky;top:0;z-index:2;justify-content:center}}
+section{padding:52px 0;border-bottom:3px solid var(--line)}
+section.alt{background:var(--river);color:#111}section.or{background:var(--acc);color:#fff}
+.lede{font-size:19px;max-width:700px;margin:0 0 26px}
+.plan{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px;margin-top:28px}
+.day{background:var(--card);border:4px solid var(--line);box-shadow:7px 7px 0 var(--line);padding:18px}
+.day.key{background:var(--acc);color:#fff}
+.day .d{font-family:Anton,sans-serif;font-size:34px;line-height:1}
+.day .t{font-weight:800;margin:6px 0 8px}
+.day ul{margin:0;padding-left:18px}.day li{margin:4px 0}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px}
+.box{background:#fff;color:#111;border:4px solid #111;box-shadow:7px 7px 0 #111;padding:20px}
+.box h3{margin:0 0 8px;font-size:20px}
+.copy{white-space:pre-wrap;background:#F4F1EA;border:2px dashed #111;padding:14px;font-size:16px;margin:10px 0}
+button{font:800 16px "Bricolage Grotesque",sans-serif;background:#111;color:#fff;border:0;min-height:44px;padding:0 18px;cursor:pointer;border-radius:4px}
+button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.tag{background:#fff;color:#111;border:3px solid #111;padding:6px 12px;font-weight:800}
+.tag small{display:block;font-weight:400;font-size:13px}
+ol.tips,ul.tips{padding-left:22px;max-width:760px}ol.tips li,ul.tips li{margin:10px 0}
+.list{columns:2 300px;column-gap:30px}.list p{break-inside:avoid;margin:0 0 10px}
+.note{font-size:14px;opacity:.85}
+footer{background:var(--teal);color:#F4F1EA;padding:30px 0;font-size:15px}
+a{color:inherit}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header><div class="wrap">
+<div class="k">Day of Action · Tuesday 12/15</div>
+<h1>Social media<br><span class="hl">toolkit</span></h1>
+<p>What to post, when, who to tag, and how to reach people beyond our parent chats.</p>
+</div></header>
+<nav class="scroll"><a href="#plan">Posting plan</a><a href="#tags">Who to tag</a><a href="#captions">Captions</a><a href="#stories">Story ideas</a><a href="#photos">Photo tips</a><a href="#reach">Get it seen</a><a href="#facts">Keep it accurate</a></nav>
+
+<section id="plan"><div class="wrap">
+<h2>Posting plan, Sun to Wed</h2>
+<p class="lede">You don't need to do all of it. One post on Tuesday and one share before helps a lot.</p>
+<div class="plan" id="days"></div>
+</div></section>
+
+<section id="tags" class="alt"><div class="wrap">
+<h2>Who to tag</h2>
+<p class="lede">Each handle was checked on the account's own official website.</p>
+<div class="tags" id="taglist"></div>
+<p><b>Also tag your own LAUSD Board member</b> (all 7 are listed at <a href="https://boe.lausd.org">boe.lausd.org</a>) and <b>your state reps</b> (look them up by address at <a href="https://findyourrep.legislature.ca.gov">findyourrep.legislature.ca.gov</a>).</p>
+<div class="box"><h3>Copy all tags + hashtags</h3><div class="copy" id="tagcopy"></div><button data-c="tagcopy">Copy</button></div>
+</div></section>
+
+<section id="captions"><div class="wrap">
+<h2>Ready-to-copy captions</h2>
+<p class="lede">Swap in your school's name and add one real detail of your own.</p>
+<div class="grid2" id="caps"></div>
+</div></section>
+
+<section id="stories" class="or"><div class="wrap">
+<h2>Story ideas</h2>
+<ol class="tips">
+<li><b>Poll sticker:</b> "Coming to the picket Tuesday?" Yes / Cheering from afar</li>
+<li><b>Link sticker</b> to the letter page or comment form: "Takes 5 minutes."</li>
+<li><b>Question box:</b> "Which adult at your kid's school would you fight for?" Positions only, no staff names.</li>
+<li><b>Tuesday:</b> repost every picket photo you're tagged in and save the best to a Highlight.</li>
+</ol>
+</div></section>
+
+<section id="photos"><div class="wrap">
+<h2>Photo + video tips</h2>
+<div class="grid2">
+<ul class="tips">
+<li><b>One wide shot</b> of the crowd with the school name in it, plus readable signs.</li>
+<li><b>Vertical video,</b> 10 to 15 seconds. A chant works great.</li>
+<li><b>Post within the hour</b> and drop it in your parent chat.</li>
+</ul>
+<ul class="tips">
+<li><b>Kids' faces:</b> only with their parents' OK. Backs of heads and signs are safe.</li>
+<li><b>Staff:</b> ask before featuring a teacher or aide up close.</li>
+<li><b>Say where and when</b> in the caption so it reads as real and local.</li>
+</ul>
+</div>
+</div></section>
+
+<section id="reach" class="alt"><div class="wrap">
+<h2>Get it seen beyond our circle</h2>
+<p class="lede">Tags get buried. DM news outlets one photo; ask community accounts to reshare to their story.</p>
+<div class="list" id="outlets"></div>
+<p class="note">Each account is linked from the outlet's or group's own website.</p>
+<div class="box" style="margin-top:20px"><h3>DM template for news outlets</h3><div class="copy" id="dm">Hi! LAUSD families and staff are picketing at schools across LA on Tuesday 12/15, before the morning bell, and heading to the LAUSD Board meeting at 333 S. Beaudry Ave (public comment 3:30 PM). Next year, high-need school funding drops from $603M to $80M, and 481 LAUSD schools lose all of it. Happy to share photos or connect you with parents.</div><button data-c="dm">Copy</button></div>
+</div></section>
+
+<section id="facts"><div class="wrap">
+<h2>Keep it accurate</h2>
+<ul class="tips">
+<li><b>"$603M → $80M":</b> high-need school funding (SENI) next year, an 87% cut; 481 schools lose all of it. (UTLA funding tool)</li>
+<li><b>"$3.9 billion":</b> say the state is "holding back" school funding, not that it "owes" it. (EdSource)</li>
+<li><b>Contracts:</b> the Board voted 7-0 in March to publish ALL outside contracts; the Nov 30 database covers only part. Say "show us ALL the contracts."</li>
+<li><b>It's a picket, not a strike.</b> School is open. Name positions, not staff.</li>
+</ul>
+</div></section>
+
+<footer><div class="wrap">Shared by the LAUSD Parent Community. Times and meeting details from boe.lausd.org; check your school's parent group or UTLA rep for your school's picket plan.</div></footer>
+
+<script>{
+const days=[
+["Sun 12/13","Remind + prep",["Story: send your written comment tonight (link sticker)","Sign-making photos, kids' hands, no faces"],0],
+["Mon 12/14","Sign-up day",["10 AM Story: Board speaker sign-up is open, spots fill fast","Evening: countdown sticker + \"see you tomorrow\""],0],
+["Tue 12/15","Day of action",["Morning: picket photo or 10-sec video, tag everyone","3:00 PM: Beaudry photo if you're there (public comment 3:30)","All day: reshare families' posts"],1],
+["Wed 12/16","Say thanks",["Recap carousel of the best photos","Thank teachers, staff and families who showed up"],0]];
+document.getElementById('days').innerHTML=days.map(([d,t,l,k])=>`<div class="day${k?' key':''}"><div class="d">${d}</div><div class="t">${t}</div><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+const tags=[["@utlanow","UTLA (teachers' union)"],["@seiulocal99","SEIU 99 (support staff)"],["@laschools","LAUSD"],["@becerraforgovernor","Governor-elect Becerra"]];
+document.getElementById('taglist').innerHTML=tags.map(([h,w])=>`<span class="tag">${h}<small>${w}</small></span>`).join('');
+const T="@utlanow @seiulocal99 @laschools @becerraforgovernor";
+const H="#StopTheCuts #FundOurSchools #UTLA #LAUSD";
+document.getElementById('tagcopy').textContent=T+"\n"+H;
+const caps=[
+["Picket (morning)",`Out at (your school) this morning with families, teachers and staff. Next year's LAUSD budget cuts the aides, counselors, tutors and campus aides our kids count on, while California holds back $3.9B in school funding. Fund our schools.\n\n${T}\n${H}`],
+["Board meeting (afternoon)",`Families at the LAUSD Board meeting today. Before you cut the adults who keep our kids safe and learning, fund our schools. And show us ALL the contracts.\n\n${T}\n${H}`],
+["Piquete (mañana), español",`Esta mañana en (tu escuela) con familias, maestros y personal. El presupuesto de LAUSD para el próximo año recorta asistentes, consejeros, tutores y supervisores que nuestros niños necesitan, mientras California retiene $3.9 mil millones en fondos escolares. Financien nuestras escuelas.\n\n${T}\n${H}`],
+["Junta del Consejo (tarde), español",`Familias presentes hoy en la junta del Consejo de LAUSD. Antes de recortar a los adultos que cuidan y enseñan a nuestros niños, financien nuestras escuelas.\n\n${T}\n${H}`],
+["Before Tuesday (Sun to Mon)",`Tuesday 12/15, families are joining teachers and staff on the picket line at every LAUSD school before the bell. School is open as usual. Walk your kid in, then come back out. Who's coming with me?\n\n${H}`],
+["Wednesday recap",`Thank you to every family, teacher and staff member who showed up yesterday. This is what a school community looks like. We're not done: keep the emails coming to the Board and Governor-elect Becerra.\n\n${T}\n${H}`]];
+document.getElementById('caps').innerHTML=caps.map(([t,c],i)=>`<div class="box"><h3>${t}</h3><div class="copy" id="c${i}"></div><button data-c="c${i}">Copy</button></div>`).join('');
+caps.forEach(([t,c],i)=>document.getElementById('c'+i).textContent=c);
+const outlets=[["@theeastsider","The Eastsider"],["@lataco","L.A. Taco"],["@laistofficial","LAist"],["@edsource","EdSource"],["@knockdotla","Knock LA"],["@lapublicpress","LA Public Press"],["@hey.lalocal","The LA Local"],["@theoccidentalnews","The Occidental"],["@ernc_la","Eagle Rock Neighborhood Council"],["@highlandparknc","Highland Park NC"]];
+document.getElementById('outlets').innerHTML=outlets.map(([h,n])=>`<p><b>${h}</b> · ${n}</p>`).join('');
+document.addEventListener('click',async e=>{const b=e.target.closest('button[data-c]');if(!b)return;const txt=document.getElementById(b.dataset.c).textContent;try{await navigator.clipboard.writeText(txt);b.textContent='Copied!'}catch(_){const r=document.createRange();r.selectNodeContents(document.getElementById(b.dataset.c));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected, now copy'}setTimeout(()=>b.textContent='Copy',2000)});
+}</script>
+</body></html>
