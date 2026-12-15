@@ -167,7 +167,7 @@ const board=[["District 1","Sherlett Hendy Newbill","","@sherlett4bd1","South LA
 document.getElementById('boardlist').innerHTML=board.map(([d,n,r,h,a])=>`<span class="tag">${n}<small>${d}${r?' · '+r:''}${h?' · '+h:''}</small>${a?`<small class="area">${a}</small>`:''}${h?`<button class="mini" data-h="${h}">Copy ${h}</button>`:''}</span>`).join('');
 document.getElementById('boardcopy').textContent=board.map(b=>b[3]).filter(Boolean).join(' ');
 document.addEventListener('click',async e=>{const b=e.target.closest('button[data-h]');if(!b)return;const t=b.textContent;try{await navigator.clipboard.writeText(b.dataset.h);b.textContent='Copied!'}catch(_){b.textContent=b.dataset.h}setTimeout(()=>b.textContent=t,1500)});
-const city=[["Mayor of LA","Nithya Raman","@nithyaforthecity"]];
+const city=[["Mayor of LA","Nithya Raman","@mayorofla"]];
 document.getElementById('citylist').innerHTML=city.map(([d,n,h])=>`<span class="tag">${n}<small>${d}${h?' · '+h:''}</small>${h?`<button class="mini" data-h="${h}">Copy ${h}</button>`:''}</span>`).join('');
 const T="@utlanow @seiulocal99 @laschools @becerraforgovernor";
 const H="#StopTheCuts #FundOurSchools #UTLA #LAUSD";
